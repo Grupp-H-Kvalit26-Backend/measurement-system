@@ -1,4 +1,4 @@
-﻿const API_BASE_URL = "https://localhost:7009/api/measurements";
+﻿const API_BASE_URL = "https://localhost:7070/api/measurements";
 
 async function fetchMeasurement(endpoint, elementId, unit, fallbackKeys = []) {
     try {
