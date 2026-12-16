@@ -1,12 +1,13 @@
+using MeasurementServices.Api.Modules.Endpoints;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Endpoints;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Repositories;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Services;
 using MeasurementServices.Api.Modules.InsideTemperatureModule.Endpoints;
-using MeasurementServices.Api.Modules.InsideTemperatureModule.Repository;
-using MeasurementServices.Api.Modules.InsideTemperatureModule.Services;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Endpoints;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Repositories;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Services;
+using MeasurementServices.Api.Modules.Repository;
+using static MeasurementServices.Api.Modules.Services.InsideTemperatureServices;
 
 var builder = WebApplication.CreateBuilder(args);
 

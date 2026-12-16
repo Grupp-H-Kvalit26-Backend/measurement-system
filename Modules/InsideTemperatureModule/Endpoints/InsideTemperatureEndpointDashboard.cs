@@ -87,13 +87,13 @@ public static class DashboardEndpoints
 
                         if (temp < 20.0) {
                             circle.classList.add('blue');
-                            status.innerText = 'Kallt (under 20°C)';
+                            status.innerText = 'Kallt (under 19°C)';
                         } else if (temp <= 23.0) {
                             circle.classList.add('green');
-                            status.innerText = 'Behagligt (20–23°C)';
+                            status.innerText = 'Behagligt (19–22°C)';
                         } else {
                             circle.classList.add('red');
-                            status.innerText = 'Varmt (över 23°C)';
+                            status.innerText = 'Varmt (över 22°C)';
                         }
                     } catch (err) {
                         console.error('Fel vid hämtning:', err);
@@ -101,7 +101,7 @@ public static class DashboardEndpoints
                 }
 
                 fetchTemperature();
-                setInterval(fetchTemperature, 3000);
+                setInterval(fetchTemperature, 10000);
             </script>
         </body>
         </html>
