@@ -2,7 +2,6 @@ using MeasurementServices.Api.Modules.Endpoints;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Endpoints;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Repositories;
 using MeasurementServices.Api.Modules.InsideHumidityModule.Services;
-using MeasurementServices.Api.Modules.InsideTemperatureModule.Endpoints;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Endpoints;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Repositories;
 using MeasurementServices.Api.Modules.OutsideTemperatureModule.Services;
@@ -43,11 +42,13 @@ app.UseCors();
 app.UseAuthorization();
 app.MapOpenApi();
 
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
 app.MapInsideHumidityEndpoints();
 app.MapInsTemperatureEndpoints();
 app.MapOutsideTemperatureEndpoints();
 app.MapOutsideTemperatureDashboardEndpoints();
 
-app.MapDashboardEndpoints();
 
 app.Run();
